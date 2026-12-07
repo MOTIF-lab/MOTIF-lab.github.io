@@ -1499,3 +1499,22 @@ html.reduced .reveal { opacity: 1; transform: none; transition: none; }
   .rs-approach-grid, .rs-theme-grid { grid-template-columns: 1fr; gap: 1.5rem; }
   .rs-theme-grid--flip .rs-figure { order: 0; }
 }
+
+/* ----- self-hosted project video (first used on /projects/cam2wzdx/) ----- */
+.prose .project-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--usf-green-dark);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+.prose details.transcript { margin: -.75rem 0 2rem; font-size: .92rem; }
+.prose details.transcript summary { cursor: pointer; color: var(--usf-green); font-weight: 600; }
+.prose details.transcript p { color: var(--text-muted); }
+/* Plain markdown tables inside .prose (first used on /projects/cam2wzdx/). */
+.prose table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.25rem; font-size: .95rem; }
+.prose th, .prose td { padding: .55rem .7rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+.prose thead th { background: var(--bg-alt); color: var(--usf-green-dark); font-size: .78rem; letter-spacing: .05em; text-transform: uppercase; }
